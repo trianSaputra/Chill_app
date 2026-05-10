@@ -1,0 +1,202 @@
+@import url("/styles/style.css");
+
+body {
+    background-image: url("../images/login-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+}
+
+.login-container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.login-card{
+    gap: 20px;
+    width: 306px;
+    max-width: 529px;
+    height: fit-content;
+    background-color: rgba(24, 26, 28, 0.84);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 22.59px 24px;
+}
+
+#logo {
+    width: auto;
+    height: 24px;
+}
+
+.login-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4.62px;
+}
+
+.login-title h1 {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 140%;
+    color: #FFFFFF;
+    letter-spacing: 0.2px;
+    text-align: center;
+}
+
+.login-title p {
+    font-weight: 300;
+    font-size: 10px;
+    line-height: 140%;
+    color: #FFFFFF;
+    letter-spacing: 0.2px;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3.47px;
+    position: relative;
+} 
+
+.input-form:nth-child(2) {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.input-form:nth-child(3) {
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+.input-form label {
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 140%;
+    color: #FFFFFF;
+    letter-spacing: 0.2px;
+    width: 100%;
+}
+
+.input-form input {
+    width: 100%;
+    height: 28px;
+    background: transparent;
+    border-radius: 12px;
+    border: 0.58px solid rgba(231, 227, 252, 0.23);
+    padding: 8px 12px;
+    color: #C1C2C4;
+    font-weight: 400;
+    font-size: 9.24px;
+    line-height: 140%;
+    letter-spacing: 0.12px;
+    text-align: left;
+}
+
+.input-form img {
+    cursor: pointer;
+    width: 12px;
+    height: 12px;
+    position: absolute;
+    align-self: flex-end;
+    right : 11.55px;
+    top: 55%;
+}
+
+.login-bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.login-bottom p {
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #C1C2C4;
+}
+
+.login-bottom a {
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.login-bottom a:hover {
+    text-decoration: underline;
+}
+
+.login-action {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.login-button {
+    width: 100%;
+    height: 30.17px;
+    background-color: transparent;
+    border-radius: 13.86px;
+    border: 0.58px solid rgba(231, 227, 252, 0.23);
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 10px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background-color: rgba(61, 65, 66, 1);
+}
+
+.login-action p {
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #9d9ea1;
+}
+
+.google-login-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.google-login-button img {
+    width: 10px;
+    height: 10px;
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Chill App</title>
+    <link
+      rel="shorcut icon"
+      href="./images/movie-open.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="./styles/login.css" />
+  </head>
+  <body>
+    <main class="login-container">
+      <div class="login-card">
+        <img src="./images/logo.png" alt="" srcset="" id="logo" />
+        <div class="login-title">
+          <h1>Masuk</h1>
+          <p>Selamat Datang Kembali</p>
+        </div>
+        <form action="#" method="post">
+          <div class="input-form">
+            <label for="username">Username</label>
+            <input
+              type="text"
+              name="username"
+              id="username"
+              placeholder="Masukkan Username"
+            />
+          </div>
+          <div class="input-form">
+            <label for="password">Kata Sandi</label>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Masukkan Kata Sandi"
+            />
+            <img src="./images/eye-off.png" alt="" />
+          </div>
+          <div class="login-bottom">
+            <p>Belum punya akun?<a href="/register.html">Daftar</a></p>
+            <a href="#">Lupa Kata Sandi?</a>
+          </div>
+          <div class="login-action">
+            <button type="submit" class="login-button">Masuk</button>
+            <p>atau</p>
+            <button type="button" class="login-button google-login-button">
+              <img src="./images/google-icon.png" alt="" />Masuk dengan Google
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>
